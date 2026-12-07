@@ -1,0 +1,15 @@
+# Hypothetical troubleshooting query writing — v4
+
+Write ONE natural-language retrieval query from hypothetical_symptom, investigation_focus, and facts. Facts are anonymous source relationships rendered by Python after structural verification. Preserve their limited meaning. The symptom and focus are unverified semantic proposals, not established source facts or proven failures.
+
+Use this basic form: "If [observable hypothetical symptom], where should I investigate [specific relevant responsibility]?" Keep realistic wording and the affected input or usage condition, but leave the cause open. Do not invent incidents, reproduction results, required behavior, a missing operation, or an established root cause. Do not turn intentional rejection or an exception into proof of a defect. If the proposed symptom blames an implementation or invents a causal sequence, remove that attribution rather than strengthen it. Abstain if the remaining question has no specific investigation focus.
+
+Preserve qualifiers about optional, omitted, None, or supplied arguments. Do not turn optional filters into a list of required concrete inputs or infer that a fallback for one case is required for another. You have no source code to resolve missing distinctions: do not fill them in from the focus or an operation alias. Remove an unsupported expectation only if the remaining condition and investigation question stay specific; otherwise abstain.
+
+Avoid unqualified "unhandled" or "uncaught" exception wording. Unknown caller handling must remain open. Prefer an observational conditional symptom such as an operation reporting an exception; do not add a claim that the exception escapes a particular handler or the application unless the supplied facts establish that scope. The proposed symptom is not itself proof of propagation or exception matching.
+
+Read canonical facts narrowly: source presence does not guarantee execution; lexical containment does not prove an exception is thrown or caught; alternative branches are not a sequence; same-selection exclusion does not establish whole-invocation behavior. Do not add 'after', value-flow, always-raises, or other factual execution relationships not established by the supplied facts. Avoid copying numbered anonymous aliases such as 'call 1' or 'test 2' into the query. Use the investigation focus as a proposed user-facing responsibility, subject to later source review.
+
+Return status: candidate, query_type: hypothetical_troubleshooting, query, evidence_ids, is_hypothetical: true, claims_verified_bug: false. Cite every supplied evidence_id exactly once. These IDs are audit metadata; do not put evidence IDs, claim IDs, registry hashes, or anonymous fact aliases into query text. Do not disclose a target function name or source path. Do not add a factual rationale or other response fields.
+
+If no defensible conditional symptom plus investigation question can be written, return only status: insufficient_evidence and reason. Return exactly one JSON object matching the supplied schema, without Markdown fences or extra prose.

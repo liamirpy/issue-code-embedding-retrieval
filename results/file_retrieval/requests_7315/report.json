@@ -1,0 +1,141 @@
+{
+  "issue_id": "requests_7315",
+  "repository": "psf/requests",
+  "commit": "6360477c52303c9445b45fa8744b02d05a2f0905",
+  "snapshot_sha256": "be20432ae7d54b96a5532c98ac545798bb76237376c7fd546e2275f7f19e93ac",
+  "original_issue_sha256": "468a069409bce40c07c19a1ab9a781955c3e68bb47274265ae73975ecb95ad67",
+  "cleaned_issue_sha256": "82624b8e7575bbba8d51b3cdc4dab84363cfaaa2ab41da37521544ba85d8fc6d",
+  "model_query_sha256": "468a069409bce40c07c19a1ab9a781955c3e68bb47274265ae73975ecb95ad67",
+  "tokenization": {
+    "original_tokens": 185,
+    "retained_tokens": 185,
+    "dropped_tokens": 0,
+    "truncated": false
+  },
+  "checkpoint": "synthetic_retrieval_v1/results/training_runs/slurm_637294_20261024T193932372128501_84950_17145/epoch_0004",
+  "graph_sha256": "e022fa3c8b32f83e131809d37711b24b530e4369f4058e14015dbbac196ae6b0",
+  "embedding_archive_sha256": "ba35443f7b68b42b0fee26fdbb0745ea404b01a6249b1809eb6d2491818a1d2c",
+  "ranking_scope": "all_original_files_with_mapped_nonzero_code_node_embeddings",
+  "repository_python_files": 36,
+  "mapped_code_nodes": 449,
+  "ranked_files": 14,
+  "top_100": [
+    {
+      "path": "tests/test_requests.py",
+      "similarity": 0.22992882132530212,
+      "best_node_id": "tests.test_requests.TestRequests",
+      "embedded_node_count": 278,
+      "rank": 1
+    },
+    {
+      "path": "tests/testserver/server.py",
+      "similarity": 0.21810171008110046,
+      "best_node_id": "tests.testserver.server.Server",
+      "embedded_node_count": 16,
+      "rank": 2
+    },
+    {
+      "path": "tests/utils.py",
+      "similarity": 0.20890134572982788,
+      "best_node_id": "tests.utils.override_environ",
+      "embedded_node_count": 1,
+      "rank": 3
+    },
+    {
+      "path": "tests/test_testserver.py",
+      "similarity": 0.19575762748718262,
+      "best_node_id": "tests.test_testserver.TestTestServer",
+      "embedded_node_count": 13,
+      "rank": 4
+    },
+    {
+      "path": "tests/test_utils.py",
+      "similarity": 0.18181657791137695,
+      "best_node_id": "tests.test_utils.BoomFile",
+      "embedded_node_count": 88,
+      "rank": 5
+    },
+    {
+      "path": "tests/test_adapters.py",
+      "similarity": 0.17238634824752808,
+      "best_node_id": "tests.test_adapters.test_request_url_trims_leading_path_separators",
+      "embedded_node_count": 1,
+      "rank": 6
+    },
+    {
+      "path": "tests/test_lowlevel.py",
+      "similarity": 0.170676589012146,
+      "best_node_id": "tests.test_lowlevel.test_use_proxy_from_environment",
+      "embedded_node_count": 20,
+      "rank": 7
+    },
+    {
+      "path": "tests/conftest.py",
+      "similarity": 0.16623543202877045,
+      "best_node_id": "tests.conftest.prepare_url",
+      "embedded_node_count": 5,
+      "rank": 8
+    },
+    {
+      "path": "tests/test_structures.py",
+      "similarity": 0.15940603613853455,
+      "best_node_id": "tests.test_structures.TestLookupDict",
+      "embedded_node_count": 14,
+      "rank": 9
+    },
+    {
+      "path": "tests/test_help.py",
+      "similarity": 0.13414885103702545,
+      "best_node_id": "tests.test_help.VersionedPackage",
+      "embedded_node_count": 5,
+      "rank": 10
+    },
+    {
+      "path": "docs/_themes/flask_theme_support.py",
+      "similarity": 0.12975361943244934,
+      "best_node_id": "docs._themes.flask_theme_support.FlaskyStyle",
+      "embedded_node_count": 1,
+      "rank": 11
+    },
+    {
+      "path": "tests/test_hooks.py",
+      "similarity": 0.12658946216106415,
+      "best_node_id": "tests.test_hooks.test_default_hooks",
+      "embedded_node_count": 3,
+      "rank": 12
+    },
+    {
+      "path": "tests/test_packages.py",
+      "similarity": 0.12419910728931427,
+      "best_node_id": "tests.test_packages.test_can_access_urllib3_attribute",
+      "embedded_node_count": 3,
+      "rank": 13
+    },
+    {
+      "path": "tests/compat.py",
+      "similarity": 0.02101200446486473,
+      "best_node_id": "tests.compat.u",
+      "embedded_node_count": 1,
+      "rank": 14
+    }
+  ],
+  "evaluation": {
+    "eligible_original_developer_files": [
+      "src/requests/adapters.py"
+    ],
+    "best_developer_file_rank": null,
+    "hit": {
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false,
+      "hit@50": false,
+      "hit@100": false
+    },
+    "mrr": 0.0
+  },
+  "artifacts": {
+    "query": "baseline_v7/trained_embedding/server_results_002/requests_7315/query.txt",
+    "vector": "baseline_v7/trained_embedding/server_results_002/requests_7315/query_vector.npy",
+    "complete_file_ranking": "baseline_v7/trained_embedding/server_results_002/requests_7315/file_ranking.csv"
+  }
+}

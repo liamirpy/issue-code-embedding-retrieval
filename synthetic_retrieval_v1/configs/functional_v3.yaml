@@ -1,0 +1,24 @@
+schema_version: 1
+experiment_id: functional_v003
+query_type: functional
+generation_contract_version: 2
+analysis_payload_encoding: operation_table_v1
+project_root_from_config_directory: ../..
+pilot_config: synthetic_retrieval_v1/configs/pilot.yaml
+default_function: requests.models.PreparedRequest.prepare_url
+results_root: synthetic_retrieval_v1/results/functional_v003
+dataset_root: synthetic_retrieval_v1/data/functional_v003
+prompts:
+  analysis: synthetic_retrieval_v1/prompts/functional_guard_analysis.md
+  query: synthetic_retrieval_v1/prompts/functional_guard_query.md
+  review: synthetic_retrieval_v1/prompts/functional_guard_review.md
+stages:
+  analysis:
+    temperature: 0.2
+    max_output_tokens: 1536
+  query:
+    temperature: 0.2
+    max_output_tokens: 512
+  review:
+    temperature: 0.0
+    max_output_tokens: 1024

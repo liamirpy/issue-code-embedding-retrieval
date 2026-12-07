@@ -1,0 +1,133 @@
+{
+  "issue_id": "httpx_3672",
+  "repository": "encode/httpx",
+  "commit": "4acf5c2c37714cc63b5cf71b3e284fca83c90311",
+  "snapshot_sha256": "d1afdad9b9d433ebc345968ed90c4c401ed82f5fdfd27ab82eeaf92a49d9e2ed",
+  "original_issue_sha256": "88b6d5135ef29b988ba3c21596c4215efaad62379337b6749be4c8c7b26c4487",
+  "cleaned_issue_sha256": "54982f56b4a9ebd4e17791e8273e1d5ec13020791c523dc8c7264d33c196ccc4",
+  "model_query_sha256": "88b6d5135ef29b988ba3c21596c4215efaad62379337b6749be4c8c7b26c4487",
+  "tokenization": {
+    "original_tokens": 78,
+    "retained_tokens": 78,
+    "dropped_tokens": 0,
+    "truncated": false
+  },
+  "checkpoint": "synthetic_retrieval_v1/results/training_runs/slurm_637294_20261024T193932372128501_84950_17145/epoch_0004",
+  "graph_sha256": "85e7d53e72ea73db45bef4db2941e57a798219a68b4d2015be669c8863612c5c",
+  "embedding_archive_sha256": "374b4543ae7eebd322c3ab78facab817bc21de098a3594d69d78e9de630dc5d3",
+  "ranking_scope": "all_original_files_with_mapped_nonzero_code_node_embeddings",
+  "repository_python_files": 45,
+  "mapped_code_nodes": 144,
+  "ranked_files": 12,
+  "top_100": [
+    {
+      "path": "tests/test_pool.py",
+      "similarity": 0.3321351408958435,
+      "best_node_id": "tests.test_pool.server",
+      "embedded_node_count": 9,
+      "rank": 1
+    },
+    {
+      "path": "tests/test_client.py",
+      "similarity": 0.33206427097320557,
+      "best_node_id": "tests.test_client.server",
+      "embedded_node_count": 12,
+      "rank": 2
+    },
+    {
+      "path": "tests/test_quickstart.py",
+      "similarity": 0.33206427097320557,
+      "best_node_id": "tests.test_quickstart.server",
+      "embedded_node_count": 7,
+      "rank": 3
+    },
+    {
+      "path": "tests/test_content.py",
+      "similarity": 0.3113497793674469,
+      "best_node_id": "tests.test_content.test_text",
+      "embedded_node_count": 21,
+      "rank": 4
+    },
+    {
+      "path": "tests/test_request.py",
+      "similarity": 0.31038591265678406,
+      "best_node_id": "tests.test_request.test_request_bytes",
+      "embedded_node_count": 8,
+      "rank": 5
+    },
+    {
+      "path": "tests/test_response.py",
+      "similarity": 0.30870532989501953,
+      "best_node_id": "tests.test_response.test_response_bytes",
+      "embedded_node_count": 8,
+      "rank": 6
+    },
+    {
+      "path": "tests/test_urls.py",
+      "similarity": 0.28962257504463196,
+      "best_node_id": "tests.test_urls.test_url_escaping",
+      "embedded_node_count": 20,
+      "rank": 7
+    },
+    {
+      "path": "tests/test_parsers.py",
+      "similarity": 0.283871591091156,
+      "best_node_id": "tests.test_parsers.test_1xx_status_code",
+      "embedded_node_count": 29,
+      "rank": 8
+    },
+    {
+      "path": "tests/test_streams.py",
+      "similarity": 0.17627674341201782,
+      "best_node_id": "tests.test_streams.test_bytestream",
+      "embedded_node_count": 4,
+      "rank": 9
+    },
+    {
+      "path": "tests/test_urlencode.py",
+      "similarity": 0.1539410948753357,
+      "best_node_id": "tests.test_urlencode.test_urldecode_empty",
+      "embedded_node_count": 4,
+      "rank": 10
+    },
+    {
+      "path": "tests/test_network.py",
+      "similarity": 0.11742179095745087,
+      "best_node_id": "tests.test_network.echo",
+      "embedded_node_count": 6,
+      "rank": 11
+    },
+    {
+      "path": "tests/test_headers.py",
+      "similarity": 0.11309216916561127,
+      "best_node_id": "tests.test_headers.test_headers_from_dict",
+      "embedded_node_count": 16,
+      "rank": 12
+    }
+  ],
+  "evaluation": {
+    "eligible_original_developer_files": [
+      "src/ahttpx/_parsers.py",
+      "src/ahttpx/_pool.py",
+      "src/ahttpx/_server.py",
+      "src/httpx/_network.py",
+      "src/httpx/_parsers.py",
+      "src/httpx/_pool.py",
+      "src/httpx/_server.py"
+    ],
+    "best_developer_file_rank": null,
+    "hit": {
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false,
+      "hit@50": false,
+      "hit@100": false
+    },
+    "mrr": 0.0
+  },
+  "artifacts": {
+    "query": "baseline_v7/trained_embedding/server_results_002/httpx_3672/query.txt",
+    "vector": "baseline_v7/trained_embedding/server_results_002/httpx_3672/query_vector.npy",
+    "complete_file_ranking": "baseline_v7/trained_embedding/server_results_002/httpx_3672/file_ranking.csv"
+  }
+}

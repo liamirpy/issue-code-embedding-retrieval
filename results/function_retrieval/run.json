@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "fixed_final_retrieval_evaluation",
+  "created_at": "2026-10-25T11:49:25.746510+00:00",
+  "settings": {
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "instruction": "Given a software issue or question, retrieve source functions relevant to understanding or investigating it.",
+    "max_length": 1024,
+    "batch_size": 8,
+    "encoder_dtype": "bfloat16",
+    "selected_epoch": 4,
+    "checkpoint_files_sha256": {
+      "manifest.json": "98a5d9832e0c8cb417d076adf4ccf342cccb76539ad2fd461d81c158e896b9f1",
+      "projection.safetensors": "88d285d4bd486507d4d47ecd80ea1e5cd30336bd27d46b033fc65c07ff489405"
+    },
+    "validation_selection_score": 0.28444142528708416
+  },
+  "checkpoint": "/scratch/amousavi/google/Training/synthetic_retrieval_v1/results/training_runs/slurm_637294_20261024T193932372128501_84950_17145/epoch_0004",
+  "qwen_load_wall_seconds": 44.95097887603333,
+  "runtime": {
+    "python": "3.12.15",
+    "torch": "2.13.0+cu130",
+    "gpu": "NVIDIA H200 NVL",
+    "cpu_threads": 8
+  },
+  "timing_note": "Component timings are batched wall times, not per-request latency; model loading is separate. No warm-up is excluded."
+}

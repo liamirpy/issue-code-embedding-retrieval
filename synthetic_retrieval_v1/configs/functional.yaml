@@ -1,0 +1,22 @@
+schema_version: 1
+experiment_id: functional_v001
+project_root_from_config_directory: ../..
+pilot_config: synthetic_retrieval_v1/configs/pilot.yaml
+default_function: fastapi.security.utils.get_authorization_scheme_param
+results_root: synthetic_retrieval_v1/results/functional_v001
+dataset_root: synthetic_retrieval_v1/data/functional_v001
+prompts:
+  analysis: synthetic_retrieval_v1/prompts/functional_analysis.md
+  query: synthetic_retrieval_v1/prompts/functional_query.md
+  review: synthetic_retrieval_v1/prompts/functional_review.md
+stages:
+  analysis:
+    temperature: 0.2
+    max_output_tokens: 1536
+  query:
+    temperature: 0.2
+    max_output_tokens: 512
+  review:
+    temperature: 0.0
+    max_output_tokens: 1024
+

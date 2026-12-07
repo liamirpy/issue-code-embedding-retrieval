@@ -1,0 +1,743 @@
+{
+  "issue_id": "fastapi_14463",
+  "repository": "fastapi/fastapi",
+  "commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a",
+  "snapshot_sha256": "22c6e5cbe1d1a2ebc72766f6e92003187db7bc6ebbe8c69d18416a308b52d35e",
+  "original_issue_sha256": "c5a930e1d6843b6239e7febcfa3541f49019d779650c58af9bacd3dfa7423b6c",
+  "cleaned_issue_sha256": "f2800abb7075353f1f5f14e153600483562045ffcda2ccb278c5570d7009ccc2",
+  "model_query_sha256": "c5a930e1d6843b6239e7febcfa3541f49019d779650c58af9bacd3dfa7423b6c",
+  "tokenization": {
+    "original_tokens": 2359,
+    "retained_tokens": 1024,
+    "dropped_tokens": 1335,
+    "truncated": true
+  },
+  "checkpoint": "synthetic_retrieval_v1/results/training_runs/slurm_637294_20261024T193932372128501_84950_17145/epoch_0004",
+  "graph_sha256": "3608c29216d7453fd35f103c639a77596157316158913ddcda1c69151b5e8a7e",
+  "embedding_archive_sha256": "8f947ca4f4b1750da383a78778f2d3cc4924c3dd0fa11c96bf5733a98771f293",
+  "ranking_scope": "all_original_files_with_mapped_nonzero_code_node_embeddings",
+  "repository_python_files": 1239,
+  "mapped_code_nodes": 3591,
+  "ranked_files": 504,
+  "top_100": [
+    {
+      "path": "fastapi/openapi/models.py",
+      "similarity": 0.30010566115379333,
+      "best_node_id": "fastapi.openapi.models.BaseModelWithConfig",
+      "embedded_node_count": 46,
+      "rank": 1
+    },
+    {
+      "path": "fastapi/exceptions.py",
+      "similarity": 0.2934998869895935,
+      "best_node_id": "fastapi.exceptions.HTTPException",
+      "embedded_node_count": 20,
+      "rank": 2
+    },
+    {
+      "path": "fastapi/_compat/v2.py",
+      "similarity": 0.2923685908317566,
+      "best_node_id": "fastapi._compat.v2.ModelField",
+      "embedded_node_count": 39,
+      "rank": 3
+    },
+    {
+      "path": "tests/test_openapi_separate_input_output_schemas.py",
+      "similarity": 0.2816953659057617,
+      "best_node_id": "tests.test_openapi_separate_input_output_schemas.get_app_client",
+      "embedded_node_count": 16,
+      "rank": 4
+    },
+    {
+      "path": "tests/test_request_params/test_form/utils.py",
+      "similarity": 0.2791041433811188,
+      "best_node_id": "tests.test_request_params.test_form.utils.get_body_model_name",
+      "embedded_node_count": 1,
+      "rank": 5
+    },
+    {
+      "path": "tests/test_serialize_response_model.py",
+      "similarity": 0.27823156118392944,
+      "best_node_id": "tests.test_serialize_response_model.Item",
+      "embedded_node_count": 17,
+      "rank": 6
+    },
+    {
+      "path": "tests/test_request_params/test_file/utils.py",
+      "similarity": 0.277246356010437,
+      "best_node_id": "tests.test_request_params.test_file.utils.get_body_model_name",
+      "embedded_node_count": 1,
+      "rank": 7
+    },
+    {
+      "path": "tests/test_request_params/test_body/utils.py",
+      "similarity": 0.2771964967250824,
+      "best_node_id": "tests.test_request_params.test_body.utils.get_body_model_name",
+      "embedded_node_count": 1,
+      "rank": 8
+    },
+    {
+      "path": "fastapi/security/http.py",
+      "similarity": 0.276972234249115,
+      "best_node_id": "fastapi.security.http.HTTPBase",
+      "embedded_node_count": 13,
+      "rank": 9
+    },
+    {
+      "path": "fastapi/security/api_key.py",
+      "similarity": 0.27591124176979065,
+      "best_node_id": "fastapi.security.api_key.APIKeyBase",
+      "embedded_node_count": 10,
+      "rank": 10
+    },
+    {
+      "path": "scripts/notify_translations.py",
+      "similarity": 0.27409183979034424,
+      "best_node_id": "scripts.notify_translations.main",
+      "embedded_node_count": 31,
+      "rank": 11
+    },
+    {
+      "path": "fastapi/applications.py",
+      "similarity": 0.27403536438941956,
+      "best_node_id": "fastapi.applications.FastAPI",
+      "embedded_node_count": 23,
+      "rank": 12
+    },
+    {
+      "path": "fastapi/dependencies/models.py",
+      "similarity": 0.2738940119743347,
+      "best_node_id": "fastapi.dependencies.models.Dependant",
+      "embedded_node_count": 13,
+      "rank": 13
+    },
+    {
+      "path": "tests/test_response_model_as_return_annotation.py",
+      "similarity": 0.27120330929756165,
+      "best_node_id": "tests.test_response_model_as_return_annotation.DBUser",
+      "embedded_node_count": 79,
+      "rank": 14
+    },
+    {
+      "path": "fastapi/routing.py",
+      "similarity": 0.27092334628105164,
+      "best_node_id": "fastapi.routing.APIRoute",
+      "embedded_node_count": 32,
+      "rank": 15
+    },
+    {
+      "path": "fastapi/security/oauth2.py",
+      "similarity": 0.27072709798812866,
+      "best_node_id": "fastapi.security.oauth2.OAuth2",
+      "embedded_node_count": 13,
+      "rank": 16
+    },
+    {
+      "path": "scripts/people.py",
+      "similarity": 0.26779264211654663,
+      "best_node_id": "scripts.people.main",
+      "embedded_node_count": 21,
+      "rank": 17
+    },
+    {
+      "path": "tests/test_computed_fields.py",
+      "similarity": 0.26668456196784973,
+      "best_node_id": "tests.test_computed_fields.Rectangle",
+      "embedded_node_count": 7,
+      "rank": 18
+    },
+    {
+      "path": "tests/test_tutorial/test_security/test_tutorial005.py",
+      "similarity": 0.2664635181427002,
+      "best_node_id": "tests.test_tutorial.test_security.test_tutorial005.get_access_token",
+      "embedded_node_count": 21,
+      "rank": 19
+    },
+    {
+      "path": "fastapi/openapi/utils.py",
+      "similarity": 0.26592808961868286,
+      "best_node_id": "fastapi.openapi.utils.get_openapi",
+      "embedded_node_count": 9,
+      "rank": 20
+    },
+    {
+      "path": "tests/test_response_model_include_exclude.py",
+      "similarity": 0.26377448439598083,
+      "best_node_id": "tests.test_response_model_include_exclude.Model2",
+      "embedded_node_count": 15,
+      "rank": 21
+    },
+    {
+      "path": "scripts/translate.py",
+      "similarity": 0.2629645764827728,
+      "best_node_id": "scripts.translate.translate_page",
+      "embedded_node_count": 21,
+      "rank": 22
+    },
+    {
+      "path": "scripts/mkdocs_hooks.py",
+      "similarity": 0.26257333159446716,
+      "best_node_id": "scripts.mkdocs_hooks.generate_renamed_section_items",
+      "embedded_node_count": 11,
+      "rank": 23
+    },
+    {
+      "path": "fastapi/security/base.py",
+      "similarity": 0.26239868998527527,
+      "best_node_id": "fastapi.security.base.SecurityBase",
+      "embedded_node_count": 1,
+      "rank": 24
+    },
+    {
+      "path": "fastapi/dependencies/utils.py",
+      "similarity": 0.26030319929122925,
+      "best_node_id": "fastapi.dependencies.utils.get_typed_return_annotation",
+      "embedded_node_count": 22,
+      "rank": 25
+    },
+    {
+      "path": "scripts/docs.py",
+      "similarity": 0.2578125,
+      "best_node_id": "scripts.docs.VisibleTextExtractor",
+      "embedded_node_count": 26,
+      "rank": 26
+    },
+    {
+      "path": "tests/test_jsonable_encoder.py",
+      "similarity": 0.25473088026046753,
+      "best_node_id": "tests.test_jsonable_encoder.DictablePerson",
+      "embedded_node_count": 50,
+      "rank": 27
+    },
+    {
+      "path": "fastapi/openapi/docs.py",
+      "similarity": 0.2547203302383423,
+      "best_node_id": "fastapi.openapi.docs.get_redoc_html",
+      "embedded_node_count": 3,
+      "rank": 28
+    },
+    {
+      "path": "fastapi/datastructures.py",
+      "similarity": 0.25372400879859924,
+      "best_node_id": "fastapi.datastructures.UploadFile",
+      "embedded_node_count": 9,
+      "rank": 29
+    },
+    {
+      "path": "scripts/sponsors.py",
+      "similarity": 0.2534632682800293,
+      "best_node_id": "scripts.sponsors.main",
+      "embedded_node_count": 14,
+      "rank": 30
+    },
+    {
+      "path": "fastapi/security/open_id_connect_url.py",
+      "similarity": 0.25131940841674805,
+      "best_node_id": "fastapi.security.open_id_connect_url.OpenIdConnect",
+      "embedded_node_count": 3,
+      "rank": 31
+    },
+    {
+      "path": "tests/test_skip_defaults.py",
+      "similarity": 0.24944427609443665,
+      "best_node_id": "tests.test_skip_defaults.ModelDefaults",
+      "embedded_node_count": 14,
+      "rank": 32
+    },
+    {
+      "path": "fastapi/params.py",
+      "similarity": 0.2490869164466858,
+      "best_node_id": "fastapi.params.Depends",
+      "embedded_node_count": 21,
+      "rank": 33
+    },
+    {
+      "path": "fastapi/encoders.py",
+      "similarity": 0.24817760288715363,
+      "best_node_id": "fastapi.encoders.jsonable_encoder",
+      "embedded_node_count": 4,
+      "rank": 34
+    },
+    {
+      "path": "tests/test_tutorial/test_security/test_tutorial004.py",
+      "similarity": 0.247970312833786,
+      "best_node_id": "tests.test_tutorial.test_security.test_tutorial004.get_access_token",
+      "embedded_node_count": 18,
+      "rank": 35
+    },
+    {
+      "path": "tests/test_tutorial/test_conditional_openapi/test_tutorial001.py",
+      "similarity": 0.24356606602668762,
+      "best_node_id": "tests.test_tutorial.test_conditional_openapi.test_tutorial001.get_client",
+      "embedded_node_count": 4,
+      "rank": 36
+    },
+    {
+      "path": "tests/test_filter_pydantic_sub_model_pv2.py",
+      "similarity": 0.2429712414741516,
+      "best_node_id": "tests.test_filter_pydantic_sub_model_pv2.ModelC",
+      "embedded_node_count": 8,
+      "rank": 37
+    },
+    {
+      "path": "tests/test_response_model_data_filter.py",
+      "similarity": 0.24073426425457,
+      "best_node_id": "tests.test_response_model_data_filter.UserBase",
+      "embedded_node_count": 8,
+      "rank": 38
+    },
+    {
+      "path": "tests/test_compat.py",
+      "similarity": 0.24007968604564667,
+      "best_node_id": "tests.test_compat.test_serialize_sequence_value_with_none_first_in_union",
+      "embedded_node_count": 13,
+      "rank": 39
+    },
+    {
+      "path": "tests/test_serialize_response_dataclass.py",
+      "similarity": 0.24004895985126495,
+      "best_node_id": "tests.test_serialize_response_dataclass.Item",
+      "embedded_node_count": 15,
+      "rank": 40
+    },
+    {
+      "path": "tests/test_response_by_alias.py",
+      "similarity": 0.23914994299411774,
+      "best_node_id": "tests.test_response_by_alias.Model",
+      "embedded_node_count": 21,
+      "rank": 41
+    },
+    {
+      "path": "tests/test_datetime_custom_encoder.py",
+      "similarity": 0.2387952357530594,
+      "best_node_id": "tests.test_datetime_custom_encoder.test_pydanticv2",
+      "embedded_node_count": 4,
+      "rank": 42
+    },
+    {
+      "path": "scripts/deploy_docs_status.py",
+      "similarity": 0.2363147735595703,
+      "best_node_id": "scripts.deploy_docs_status.main",
+      "embedded_node_count": 3,
+      "rank": 43
+    },
+    {
+      "path": "tests/test_ws_router.py",
+      "similarity": 0.23565109074115753,
+      "best_node_id": "tests.test_ws_router.make_app",
+      "embedded_node_count": 16,
+      "rank": 44
+    },
+    {
+      "path": "tests/test_custom_middleware_exception.py",
+      "similarity": 0.23321563005447388,
+      "best_node_id": "tests.test_custom_middleware_exception.ContentSizeLimitMiddleware.receive_wrapper",
+      "embedded_node_count": 6,
+      "rank": 45
+    },
+    {
+      "path": "tests/test_schema_extra_examples.py",
+      "similarity": 0.23285166919231415,
+      "best_node_id": "tests.test_schema_extra_examples.create_app",
+      "embedded_node_count": 20,
+      "rank": 46
+    },
+    {
+      "path": "tests/benchmarks/test_general_performance.py",
+      "similarity": 0.23255646228790283,
+      "best_node_id": "tests.benchmarks.test_general_performance.ItemOut",
+      "embedded_node_count": 41,
+      "rank": 47
+    },
+    {
+      "path": "tests/test_regex_deprecated_body.py",
+      "similarity": 0.23241731524467468,
+      "best_node_id": "tests.test_regex_deprecated_body.get_client",
+      "embedded_node_count": 5,
+      "rank": 48
+    },
+    {
+      "path": "tests/test_dependency_yield_scope.py",
+      "similarity": 0.2315921038389206,
+      "best_node_id": "tests.test_dependency_yield_scope.Session",
+      "embedded_node_count": 31,
+      "rank": 49
+    },
+    {
+      "path": "tests/test_stringified_annotations_simple.py",
+      "similarity": 0.23117738962173462,
+      "best_node_id": "tests.test_stringified_annotations_simple.Dep",
+      "embedded_node_count": 4,
+      "rank": 50
+    },
+    {
+      "path": "tests/test_wrapped_method_forward_reference.py",
+      "similarity": 0.23096692562103271,
+      "best_node_id": "tests.test_wrapped_method_forward_reference.test_wrapped_method_type_inference",
+      "embedded_node_count": 3,
+      "rank": 51
+    },
+    {
+      "path": "tests/test_read_with_orm_mode.py",
+      "similarity": 0.22821730375289917,
+      "best_node_id": "tests.test_read_with_orm_mode.Person",
+      "embedded_node_count": 7,
+      "rank": 52
+    },
+    {
+      "path": "scripts/topic_repos.py",
+      "similarity": 0.22578677535057068,
+      "best_node_id": "scripts.topic_repos.main",
+      "embedded_node_count": 3,
+      "rank": 53
+    },
+    {
+      "path": "tests/test_dependency_after_yield_raise.py",
+      "similarity": 0.22478626668453217,
+      "best_node_id": "tests.test_dependency_after_yield_raise.catching_dep",
+      "embedded_node_count": 9,
+      "rank": 54
+    },
+    {
+      "path": "tests/test_dependency_wrapped.py",
+      "similarity": 0.22103892266750336,
+      "best_node_id": "tests.test_dependency_wrapped.ClassInstanceWrappedDep.__call__",
+      "embedded_node_count": 30,
+      "rank": 55
+    },
+    {
+      "path": "fastapi/param_functions.py",
+      "similarity": 0.21942831575870514,
+      "best_node_id": "fastapi.param_functions.Depends",
+      "embedded_node_count": 9,
+      "rank": 56
+    },
+    {
+      "path": "tests/test_router_events.py",
+      "similarity": 0.21759551763534546,
+      "best_node_id": "tests.test_router_events.State",
+      "embedded_node_count": 15,
+      "rank": 57
+    },
+    {
+      "path": "tests/test_openapi_schema_type.py",
+      "similarity": 0.21517731249332428,
+      "best_node_id": "tests.test_openapi_schema_type.test_invalid_type_value",
+      "embedded_node_count": 2,
+      "rank": 58
+    },
+    {
+      "path": "fastapi/utils.py",
+      "similarity": 0.21496546268463135,
+      "best_node_id": "fastapi.utils.create_model_field",
+      "embedded_node_count": 8,
+      "rank": 59
+    },
+    {
+      "path": "tests/test_dependency_contextmanager.py",
+      "similarity": 0.21446025371551514,
+      "best_node_id": "tests.test_dependency_contextmanager.get_sync_async_raise",
+      "embedded_node_count": 35,
+      "rank": 60
+    },
+    {
+      "path": "fastapi/cli.py",
+      "similarity": 0.21378475427627563,
+      "best_node_id": "fastapi.cli.main",
+      "embedded_node_count": 1,
+      "rank": 61
+    },
+    {
+      "path": "tests/test_fastapi_cli.py",
+      "similarity": 0.21378473937511444,
+      "best_node_id": "tests.test_fastapi_cli.test_fastapi_cli_not_installed",
+      "embedded_node_count": 2,
+      "rank": 62
+    },
+    {
+      "path": "tests/test_additional_properties_bool.py",
+      "similarity": 0.2111026495695114,
+      "best_node_id": "tests.test_additional_properties_bool.Foo",
+      "embedded_node_count": 5,
+      "rank": 63
+    },
+    {
+      "path": "tests/test_dependency_after_yield_streaming.py",
+      "similarity": 0.2080671787261963,
+      "best_node_id": "tests.test_dependency_after_yield_streaming.dep_session",
+      "embedded_node_count": 19,
+      "rank": 64
+    },
+    {
+      "path": "tests/test_dependency_after_yield_websockets.py",
+      "similarity": 0.2080671787261963,
+      "best_node_id": "tests.test_dependency_after_yield_websockets.dep_session",
+      "embedded_node_count": 8,
+      "rank": 65
+    },
+    {
+      "path": "tests/test_custom_route_class.py",
+      "similarity": 0.2047746777534485,
+      "best_node_id": "tests.test_custom_route_class.APIRouteB",
+      "embedded_node_count": 9,
+      "rank": 66
+    },
+    {
+      "path": "tests/test_union_inherited_body.py",
+      "similarity": 0.20438213646411896,
+      "best_node_id": "tests.test_union_inherited_body.Item",
+      "embedded_node_count": 6,
+      "rank": 67
+    },
+    {
+      "path": "fastapi/middleware/asyncexitstack.py",
+      "similarity": 0.2026088386774063,
+      "best_node_id": "fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware.__init__",
+      "embedded_node_count": 2,
+      "rank": 68
+    },
+    {
+      "path": "tests/test_get_model_definitions_formfeed_escape.py",
+      "similarity": 0.20142900943756104,
+      "best_node_id": "tests.test_get_model_definitions_formfeed_escape.get_facility",
+      "embedded_node_count": 6,
+      "rank": 69
+    },
+    {
+      "path": "tests/test_dependency_class.py",
+      "similarity": 0.20114251971244812,
+      "best_node_id": "tests.test_dependency_class.CallableGenDependency.__call__",
+      "embedded_node_count": 10,
+      "rank": 70
+    },
+    {
+      "path": "tests/test_dependency_partial.py",
+      "similarity": 0.20114251971244812,
+      "best_node_id": "tests.test_dependency_partial.CallableGenDependency.__call__",
+      "embedded_node_count": 12,
+      "rank": 71
+    },
+    {
+      "path": "scripts/contributors.py",
+      "similarity": 0.19818757474422455,
+      "best_node_id": "scripts.contributors.get_graphql_pr_edges",
+      "embedded_node_count": 20,
+      "rank": 72
+    },
+    {
+      "path": "tests/test_exception_handlers.py",
+      "similarity": 0.1964435875415802,
+      "best_node_id": "tests.test_exception_handlers.route_with_http_exception",
+      "embedded_node_count": 14,
+      "rank": 73
+    },
+    {
+      "path": "tests/test_dependency_yield_except_httpexception.py",
+      "similarity": 0.1964065581560135,
+      "best_node_id": "tests.test_dependency_yield_except_httpexception.put_invalid_user",
+      "embedded_node_count": 5,
+      "rank": 74
+    },
+    {
+      "path": "tests/test_request_params/test_form/test_optional_list.py",
+      "similarity": 0.19590863585472107,
+      "best_node_id": "tests.test_request_params.test_form.test_optional_list.test_optional_list_str_schema",
+      "embedded_node_count": 24,
+      "rank": 75
+    },
+    {
+      "path": "tests/test_dependency_paramless.py",
+      "similarity": 0.195743128657341,
+      "best_node_id": "tests.test_dependency_paramless.process_auth",
+      "embedded_node_count": 8,
+      "rank": 76
+    },
+    {
+      "path": "tests/test_request_params/test_form/test_list.py",
+      "similarity": 0.19464464485645294,
+      "best_node_id": "tests.test_request_params.test_form.test_list.test_required_list_str_schema",
+      "embedded_node_count": 24,
+      "rank": 77
+    },
+    {
+      "path": "tests/test_request_params/test_form/test_optional_str.py",
+      "similarity": 0.19427253305912018,
+      "best_node_id": "tests.test_request_params.test_form.test_optional_str.test_optional_str_schema",
+      "embedded_node_count": 24,
+      "rank": 78
+    },
+    {
+      "path": "tests/test_request_params/test_form/test_required_str.py",
+      "similarity": 0.19381356239318848,
+      "best_node_id": "tests.test_request_params.test_form.test_required_str.test_required_str_schema",
+      "embedded_node_count": 24,
+      "rank": 79
+    },
+    {
+      "path": "tests/test_local_docs.py",
+      "similarity": 0.1936267912387848,
+      "best_node_id": "tests.test_local_docs.test_google_fonts_in_generated_redoc",
+      "embedded_node_count": 5,
+      "rank": 80
+    },
+    {
+      "path": "tests/test_request_params/test_file/test_optional_list.py",
+      "similarity": 0.1932298243045807,
+      "best_node_id": "tests.test_request_params.test_file.test_optional_list.test_optional_list_schema",
+      "embedded_node_count": 20,
+      "rank": 81
+    },
+    {
+      "path": "tests/test_request_params/test_body/test_optional_list.py",
+      "similarity": 0.19222384691238403,
+      "best_node_id": "tests.test_request_params.test_body.test_optional_list.test_optional_list_str_schema",
+      "embedded_node_count": 32,
+      "rank": 82
+    },
+    {
+      "path": "tests/test_request_params/test_file/test_optional.py",
+      "similarity": 0.19212785363197327,
+      "best_node_id": "tests.test_request_params.test_file.test_optional.test_optional_schema",
+      "embedded_node_count": 20,
+      "rank": 83
+    },
+    {
+      "path": "tests/test_request_params/test_body/test_list.py",
+      "similarity": 0.19192743301391602,
+      "best_node_id": "tests.test_request_params.test_body.test_list.test_required_list_str_schema",
+      "embedded_node_count": 24,
+      "rank": 84
+    },
+    {
+      "path": "tests/test_request_params/test_file/test_list.py",
+      "similarity": 0.19184808433055878,
+      "best_node_id": "tests.test_request_params.test_file.test_list.test_list_schema",
+      "embedded_node_count": 20,
+      "rank": 85
+    },
+    {
+      "path": "tests/test_request_params/test_file/test_required.py",
+      "similarity": 0.19177468121051788,
+      "best_node_id": "tests.test_request_params.test_file.test_required.test_required_schema",
+      "embedded_node_count": 20,
+      "rank": 86
+    },
+    {
+      "path": "tests/test_request_params/test_body/test_optional_str.py",
+      "similarity": 0.191611647605896,
+      "best_node_id": "tests.test_request_params.test_body.test_optional_str.test_optional_str_schema",
+      "embedded_node_count": 32,
+      "rank": 87
+    },
+    {
+      "path": "tests/test_request_params/test_body/test_required_str.py",
+      "similarity": 0.1914987862110138,
+      "best_node_id": "tests.test_request_params.test_body.test_required_str.test_required_str_schema",
+      "embedded_node_count": 24,
+      "rank": 88
+    },
+    {
+      "path": "tests/test_router_redirect_slashes.py",
+      "similarity": 0.19133707880973816,
+      "best_node_id": "tests.test_router_redirect_slashes.test_redirect_slashes_disabled",
+      "embedded_node_count": 3,
+      "rank": 89
+    },
+    {
+      "path": "tests/test_generate_unique_id_function.py",
+      "similarity": 0.19071745872497559,
+      "best_node_id": "tests.test_generate_unique_id_function.test_callback_override_generate_unique_id",
+      "embedded_node_count": 21,
+      "rank": 90
+    },
+    {
+      "path": "tests/test_annotated.py",
+      "similarity": 0.19026650488376617,
+      "best_node_id": "tests.test_annotated.test_nested_router",
+      "embedded_node_count": 4,
+      "rank": 91
+    },
+    {
+      "path": "tests/test_param_class.py",
+      "similarity": 0.18978823721408844,
+      "best_node_id": "tests.test_param_class.test_default_param_query",
+      "embedded_node_count": 3,
+      "rank": 92
+    },
+    {
+      "path": "tests/test_security_oauth2_optional.py",
+      "similarity": 0.1893024742603302,
+      "best_node_id": "tests.test_security_oauth2_optional.User",
+      "embedded_node_count": 12,
+      "rank": 93
+    },
+    {
+      "path": "tests/test_security_oauth2_optional_description.py",
+      "similarity": 0.1893024742603302,
+      "best_node_id": "tests.test_security_oauth2_optional_description.User",
+      "embedded_node_count": 12,
+      "rank": 94
+    },
+    {
+      "path": "tests/test_include_route.py",
+      "similarity": 0.18848183751106262,
+      "best_node_id": "tests.test_include_route.read_items",
+      "embedded_node_count": 2,
+      "rank": 95
+    },
+    {
+      "path": "tests/test_application.py",
+      "similarity": 0.1884126365184784,
+      "best_node_id": "tests.test_application.test_enum_status_code_response",
+      "embedded_node_count": 6,
+      "rank": 96
+    },
+    {
+      "path": "tests/test_tutorial/test_query_params/test_tutorial005.py",
+      "similarity": 0.18838006258010864,
+      "best_node_id": "tests.test_tutorial.test_query_params.test_tutorial005.test_foo_needy_very",
+      "embedded_node_count": 3,
+      "rank": 97
+    },
+    {
+      "path": "tests/test_union_body.py",
+      "similarity": 0.18837350606918335,
+      "best_node_id": "tests.test_union_body.test_post_item",
+      "embedded_node_count": 6,
+      "rank": 98
+    },
+    {
+      "path": "tests/test_starlette_exception.py",
+      "similarity": 0.18834248185157776,
+      "best_node_id": "tests.test_starlette_exception.test_get_item",
+      "embedded_node_count": 7,
+      "rank": 99
+    },
+    {
+      "path": "tests/test_tutorial/test_handling_errors/test_tutorial001.py",
+      "similarity": 0.18834248185157776,
+      "best_node_id": "tests.test_tutorial.test_handling_errors.test_tutorial001.test_get_item",
+      "embedded_node_count": 3,
+      "rank": 100
+    }
+  ],
+  "evaluation": {
+    "eligible_original_developer_files": [
+      "fastapi/openapi/utils.py"
+    ],
+    "best_developer_file_rank": 20,
+    "hit": {
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false,
+      "hit@50": true,
+      "hit@100": true
+    },
+    "mrr": 0.05
+  },
+  "artifacts": {
+    "query": "baseline_v7/trained_embedding/server_results_002/fastapi_14463/query.txt",
+    "vector": "baseline_v7/trained_embedding/server_results_002/fastapi_14463/query_vector.npy",
+    "complete_file_ranking": "baseline_v7/trained_embedding/server_results_002/fastapi_14463/file_ranking.csv"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "dry_run",
+  "settings": {
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "instruction": "Given a software issue or question, retrieve source functions relevant to understanding or investigating it.",
+    "max_length": 1024,
+    "batch_size": 8,
+    "encoder_dtype": "bfloat16",
+    "selected_epoch": 4,
+    "checkpoint_files_sha256": {
+      "manifest.json": "98a5d9832e0c8cb417d076adf4ccf342cccb76539ad2fd461d81c158e896b9f1",
+      "projection.safetensors": "88d285d4bd486507d4d47ecd80ea1e5cd30336bd27d46b033fc65c07ff489405"
+    },
+    "validation_selection_score": 0.28444142528708416
+  },
+  "tasks": {
+    "familiar_evaluation": 65,
+    "unseen_evaluation": 48
+  },
+  "qwen_loaded": false,
+  "issues_scored": false,
+  "output_created": false
+}

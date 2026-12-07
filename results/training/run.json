@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "created_at": "2026-10-24T19:39:43.302133+00:00",
+  "config": {
+    "epochs": 10,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "temperature": 0.07,
+    "seed": 42,
+    "validation_batch_size": 8,
+    "device": "cuda"
+  },
+  "provenance": {
+    "training_bundle_manifest_sha256": "f5a9162a426353a65c56791392ac58de0d4e5e6e44a60452cd5644eff74f9eed",
+    "validation_bundle_manifest_sha256": "9a2cbe8cb72c5088f1d73534dca411a8df565ac266d19bac4d98178aa771b344",
+    "validation_split_sha256": "957d1d24e3c54f8d6c3f104b531148789ba6753c3162f5a107041586222c79bf",
+    "training_quality_status": "provisional_automatic_acceptances; not human-curated or a verified-bug dataset",
+    "training_rows": 1165,
+    "candidate_functions": 782,
+    "model_id": "Qwen/Qwen3-Embedding-0.6B",
+    "backbone_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "backbone_parameter_dtypes": [
+      "torch.bfloat16"
+    ],
+    "tokenization": {
+      "model_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "instruction": "Given a software issue or question, retrieve source functions relevant to understanding or investigating it.",
+      "max_length": 1024,
+      "padding_side": "left",
+      "truncation_side": "right"
+    },
+    "selection_metric": "mrr_all",
+    "selection_ties": "retain earliest checkpoint",
+    "runtime": {
+      "python": "3.12.15",
+      "torch": "2.13.0+cu130",
+      "transformers": "5.20.2",
+      "numpy": "2.5.4"
+    }
+  },
+  "finished_at": "2026-10-24T19:40:10.314529+00:00"
+}

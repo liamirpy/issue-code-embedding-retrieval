@@ -1,0 +1,301 @@
+# Fixed real-issue assignment approved after a read-only grouping review.
+# This manifest contains IDs and split-audit notes, not generator inputs.
+# No generation, model selection, or evaluation has been executed for this approach.
+schema_version: 1
+split_id: real_issue_split_v001
+status: fixed_assignment
+project_root_from_config_directory: ../..
+tasks_path: data/gemma-4-developer-agent/files/tasks.jsonl
+tasks_sha256: e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6
+
+training:
+  supervision: synthetic_reports_only
+  source_repositories:
+    - fastapi/fastapi
+    - psf/requests
+    - encode/httpx
+  excluded_repository: Textualize/rich
+
+assignment:
+  seed: 42
+  target_validation_counts:
+    fastapi/fastapi: 13
+    psf/requests: 3
+  group_member_order: lexicographic_task_id
+  initial_group_order: lexicographic_member_tuple
+  random_seed_string_template: "{seed}:{repo}"
+  shuffle: python_random_Random_seed_string_shuffle
+  validation_selection: first_discovered_subset_sum_combination_attaining_target_count
+  remaining_training_repository_tasks: familiar_evaluation
+  httpx_assignment: familiar_evaluation
+  rich_assignment: unseen_evaluation
+  uses_model_performance_for_assignment: false
+  # Reproduction of the reviewed selection procedure:
+  # 1. For each FastAPI/Requests repository, create the reviewed related groups
+  #    below plus singleton groups for every other task.
+  # 2. Sort members of each group; sort groups by their member tuples.
+  # 3. Shuffle with random.Random(f"{seed}:{repo}").shuffle(groups).
+  # 4. Initialize reachable sums as {0: ()}. Traverse shuffled groups in order.
+  #    For each, traverse a snapshot of reachable sums in insertion order.
+  #    Add an unseen reachable sum if it is <= the target, recording the group.
+  #    Stop once the target is reachable; its first recorded combination is val.
+  # 5. Keep every other group in familiar evaluation. Never split a group.
+
+expected_counts:
+  total_tasks: 129
+  validation: 16
+  familiar_evaluation: 65
+  unseen_evaluation: 48
+  by_repository:
+    fastapi/fastapi:
+      total: 67
+      validation: 13
+      familiar_evaluation: 54
+      unseen_evaluation: 0
+    psf/requests:
+      total: 13
+      validation: 3
+      familiar_evaluation: 10
+      unseen_evaluation: 0
+    encode/httpx:
+      total: 1
+      validation: 0
+      familiar_evaluation: 1
+      unseen_evaluation: 0
+    Textualize/rich:
+      total: 48
+      validation: 0
+      familiar_evaluation: 0
+      unseen_evaluation: 48
+
+partitions:
+  # Real validation reports/labels support checkpoint and setting selection;
+  # they must not guide synthetic generation or directly update model weights.
+  validation:
+    fastapi/fastapi:
+      - fastapi_13713
+      - fastapi_14077
+      - fastapi_14266
+      - fastapi_14303
+      - fastapi_14306
+      - fastapi_14349
+      - fastapi_14356
+      - fastapi_14372
+      - fastapi_14786
+      - fastapi_14986
+      - fastapi_15589
+      - fastapi_15745
+      - fastapi_9425
+    psf/requests:
+      - requests_7433
+      - requests_7502
+      - requests_7505
+
+  # Final scoring only, after settings and checkpoint selection are fixed.
+  familiar_evaluation:
+    fastapi/fastapi:
+      - fastapi_11194
+      - fastapi_11355
+      - fastapi_12942
+      - fastapi_13207
+      - fastapi_13537
+      - fastapi_13786
+      - fastapi_13920
+      - fastapi_14099
+      - fastapi_14186
+      - fastapi_14246
+      - fastapi_14258
+      - fastapi_14262
+      - fastapi_14297
+      - fastapi_14301
+      - fastapi_14360
+      - fastapi_14361
+      - fastapi_14371
+      - fastapi_14419
+      - fastapi_14430
+      - fastapi_14448
+      - fastapi_14455
+      - fastapi_14458
+      - fastapi_14459
+      - fastapi_14463
+      - fastapi_14479
+      - fastapi_14482
+      - fastapi_14485
+      - fastapi_14487
+      - fastapi_14492
+      - fastapi_14512
+      - fastapi_14583
+      - fastapi_14605
+      - fastapi_14609
+      - fastapi_14616
+      - fastapi_14791
+      - fastapi_14794
+      - fastapi_14851
+      - fastapi_14873
+      - fastapi_14953
+      - fastapi_14962
+      - fastapi_14964
+      - fastapi_14978
+      - fastapi_15023
+      - fastapi_15030
+      - fastapi_15280
+      - fastapi_15588
+      - fastapi_15661
+      - fastapi_15763
+      - fastapi_15785
+      - fastapi_15800
+      - fastapi_5077
+      - fastapi_5624
+      - fastapi_9555
+      - fastapi_9753
+    psf/requests:
+      - requests_6589
+      - requests_6592
+      - requests_6629
+      - requests_6644
+      - requests_6757
+      - requests_7205
+      - requests_7309
+      - requests_7315
+      - requests_7328
+      - requests_7427
+    encode/httpx:
+      - httpx_3672
+
+  # Rich is entirely excluded from synthetic training and model selection.
+  unseen_evaluation:
+    Textualize/rich:
+      - rich_2725
+      - rich_2943
+      - rich_3006
+      - rich_3043
+      - rich_3052
+      - rich_3061
+      - rich_3063
+      - rich_3064
+      - rich_3067
+      - rich_3105
+      - rich_3130
+      - rich_3180
+      - rich_3278
+      - rich_3296
+      - rich_3454
+      - rich_3468
+      - rich_3469
+      - rich_3470
+      - rich_3471
+      - rich_3472
+      - rich_3480
+      - rich_3486
+      - rich_3506
+      - rich_3518
+      - rich_3521
+      - rich_3535
+      - rich_3675
+      - rich_3676
+      - rich_3718
+      - rich_3772
+      - rich_3777
+      - rich_3782
+      - rich_3882
+      - rich_3894
+      - rich_3905
+      - rich_3930
+      - rich_3934
+      - rich_3935
+      - rich_3938
+      - rich_3942
+      - rich_3944
+      - rich_3953
+      - rich_4006
+      - rich_4070
+      - rich_4075
+      - rich_4076
+      - rich_4077
+      - rich_4079
+
+grouping_review:
+  scope: FastAPI_and_Requests_validation_final_boundary
+  exact_normalized_report_duplicates_found: 0
+  reviewed_related_family_count: 13
+  related_families_are_not_claimed_exact_duplicates: true
+  shared_report_templates_alone_cause_grouping: false
+  shared_base_commits_alone_cause_grouping: false
+  review_evidence:
+    - report_similarity_after_separating_shared_templates
+    - explicit_same_issue_and_follow_up_references
+    - manual_review_of_reported_mechanisms_and_related_change_chains
+    - reference_edit_fingerprints_and_file_metadata_for_split_audit_only
+  related_groups:
+    - group_id: fastapi_extra_parameter_lists
+      repo: fastapi/fastapi
+      members: [fastapi_14303, fastapi_14356]
+      assigned_to: validation
+      reason: "Related list-valued extra-parameter parsing failures; the non-body follow-up explicitly references the form case."
+    - group_id: fastapi_oauth2_openapi_scopes
+      repo: fastapi/fastapi
+      members: [fastapi_14455, fastapi_14459]
+      assigned_to: familiar_evaluation
+      reason: "Successive attempts to address the same referenced OAuth2 OpenAPI issue, 14454."
+    - group_id: fastapi_startup_shutdown_follow_up
+      repo: fastapi/fastapi
+      members: [fastapi_14851, fastapi_14873]
+      assigned_to: familiar_evaluation
+      reason: "Startup/shutdown regression explicitly reported against the preceding on_event compatibility change."
+    - group_id: fastapi_optional_sequence_unions
+      repo: fastapi/fastapi
+      members: [fastapi_14297, fastapi_14430]
+      assigned_to: familiar_evaluation
+      reason: "Optional sequence union handling; the follow-up explicitly references the earlier implementation."
+    - group_id: fastapi_stringified_annotations
+      repo: fastapi/fastapi
+      members: [fastapi_11355, fastapi_14485]
+      assigned_to: familiar_evaluation
+      reason: "Related stringified-annotation support; the later task explicitly references the earlier task."
+    - group_id: fastapi_response_serialization_change_chain
+      repo: fastapi/fastapi
+      members: [fastapi_14962, fastapi_14964]
+      assigned_to: familiar_evaluation
+      reason: "Explicitly linked response-serialization/deprecation change chain; grouped conservatively."
+    - group_id: fastapi_tagged_annotated_union_classification
+      repo: fastapi/fastapi
+      members: [fastapi_12942, fastapi_14479, fastapi_14512]
+      assigned_to: familiar_evaluation
+      reason: "Related tagged/Annotated union classification and a documented diagnostic follow-up; grouped conservatively."
+    - group_id: fastapi_wrapped_partial_callable_introspection
+      repo: fastapi/fastapi
+      members: [fastapi_14448, fastapi_5077, fastapi_9555, fastapi_9753]
+      assigned_to: familiar_evaluation
+      reason: "Related wrapped/partial callable introspection and async dependency handling; grouped conservatively."
+    - group_id: fastapi_pydantic_v1_migration
+      repo: fastapi/fastapi
+      members: [fastapi_14583, fastapi_14609]
+      assigned_to: familiar_evaluation
+      reason: "Related Pydantic v1 deprecation/removal change chain; grouped conservatively."
+    - group_id: fastapi_parameter_aliases
+      repo: fastapi/fastapi
+      members: [fastapi_14360, fastapi_14371]
+      assigned_to: familiar_evaluation
+      reason: "Related parameter-alias validation/extraction fixes; grouped conservatively."
+    - group_id: fastapi_dependency_lifetime_scopes
+      repo: fastapi/fastapi
+      members: [fastapi_14262, fastapi_14301]
+      assigned_to: familiar_evaluation
+      reason: "Dependency lifetime-scope introduction and parameterless-dependency scope handling; grouped conservatively."
+    - group_id: requests_proxied_file_wrapper_protocols
+      repo: psf/requests
+      members: [requests_7433, requests_7502, requests_7505]
+      assigned_to: validation
+      reason: "Related getattr-proxied file-wrapper detection and protocol isinstance checks; 7505 explicitly follows 7502."
+    - group_id: requests_leading_path_separators
+      repo: psf/requests
+      members: [requests_6644, requests_7315]
+      assigned_to: familiar_evaluation
+      reason: "Related leading-path-separator normalization and preservation behavior; grouped conservatively."
+
+limitations:
+  - "The three Requests validation tasks form one related family, limiting validation diversity."
+  - "Grouping is a reviewed, conservative heuristic, not proof that every possible relationship was found."
+  - "Rich is one held-out repository; final category differences also reflect repository difficulty."
+  - "These public tasks appeared in earlier baseline work; this split is held out for the new retrieval experiment, not previously untouched project data."
+  - "This task assignment does not by itself establish a global source-snapshot timing or cross-version leakage policy."

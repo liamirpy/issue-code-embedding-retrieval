@@ -1,0 +1,6 @@
+{
+  "epoch": 4,
+  "checkpoint": "epoch_0004",
+  "selection_metric": "mrr_all",
+  "selection_score": 0.28444142528708416
+}

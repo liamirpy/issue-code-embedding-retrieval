@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "epochs_completed": 10,
+  "global_steps": 1460,
+  "best_epoch": 4,
+  "best_score": 0.28444142528708416,
+  "selection_metric": "mrr_all",
+  "best_checkpoint": "epoch_0004",
+  "wall_seconds": 27.010486118961126,
+  "finished_at": "2026-10-24T19:40:10.314529+00:00"
+}

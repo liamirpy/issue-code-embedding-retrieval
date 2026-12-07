@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "selected_epoch": 4,
+  "groups": {
+    "familiar_evaluation": {
+      "task_count": 65,
+      "mapped_task_count": 52,
+      "coverage": 0.8,
+      "mrr_all": 0.059199035735397254,
+      "mrr_covered": 0.07399879466924657,
+      "hit_at_k": {
+        "1": 0.0,
+        "5": 0.09230769230769231,
+        "10": 0.12307692307692308
+      },
+      "recall_at_k": {
+        "1": 0.0,
+        "5": 0.04528205128205128,
+        "10": 0.08830769230769231
+      },
+      "hit_at_k_covered": {
+        "1": 0.0,
+        "5": 0.11538461538461539,
+        "10": 0.15384615384615385
+      },
+      "recall_at_k_covered": {
+        "1": 0.0,
+        "5": 0.056602564102564104,
+        "10": 0.11038461538461539
+      },
+      "truncation": {
+        "query_count": 65,
+        "truncated_queries": 2,
+        "original_tokens": 15930,
+        "retained_tokens": 14279,
+        "dropped_tokens": 1651
+      },
+      "query_encode_wall_seconds": 10.379734978836495,
+      "tokenization_wall_seconds": 0.10549871705006808,
+      "search_wall_seconds": 0.025319206120911986
+    },
+    "unseen_evaluation": {
+      "task_count": 48,
+      "mapped_task_count": 40,
+      "coverage": 0.8333333333333334,
+      "mrr_all": 0.02886610997004793,
+      "mrr_covered": 0.03463933196405751,
+      "hit_at_k": {
+        "1": 0.020833333333333332,
+        "5": 0.020833333333333332,
+        "10": 0.020833333333333332
+      },
+      "recall_at_k": {
+        "1": 0.020833333333333332,
+        "5": 0.020833333333333332,
+        "10": 0.020833333333333332
+      },
+      "hit_at_k_covered": {
+        "1": 0.025,
+        "5": 0.025,
+        "10": 0.025
+      },
+      "recall_at_k_covered": {
+        "1": 0.025,
+        "5": 0.025,
+        "10": 0.025
+      },
+      "truncation": {
+        "query_count": 48,
+        "truncated_queries": 0,
+        "original_tokens": 7355,
+        "retained_tokens": 7355,
+        "dropped_tokens": 0
+      },
+      "query_encode_wall_seconds": 0.7601248229620978,
+      "tokenization_wall_seconds": 0.03242870594840497,
+      "search_wall_seconds": 0.014381012006197125
+    }
+  },
+  "finished_at": "2026-10-25T11:49:37.104650+00:00"
+}

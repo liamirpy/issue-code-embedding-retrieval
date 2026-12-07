@@ -1,0 +1,176 @@
+# Shared snapshot/function inputs and model-client settings for all three modes.
+# The function list is a curated pool, not the five-function quality pilot.
+schema_version: 1
+pilot_id: pilot_v001
+status: active_shared_inputs
+
+# Resolve all artifact/output paths below from the project root, regardless of
+# the process working directory. This value is relative to this file's directory.
+project_root_from_config_directory: ../..
+tasks_path: data/gemma-4-developer-agent/files/tasks.jsonl
+
+selection:
+  snapshot_rule: first_task_per_training_repository_in_published_tasks_file_order
+  function_rule: curated_varied_feasibility_sample_with_verified_source_and_embedding
+  random_seed: null  # This pilot function selection was not a random sample.
+  expected_function_count: 20
+  uses_real_issue_text_or_reference_fixes: false
+
+training_source_repositories:
+  - fastapi/fastapi
+  - psf/requests
+  - encode/httpx
+
+excluded_from_generation_and_training:
+  - Textualize/rich
+
+# Real reports do not directly train the initial model. The fixed manifest
+# records exact task IDs and reviewed related groups; the path is project-relative.
+real_issue_split:
+  status: fixed_assignment
+  manifest_path: synthetic_retrieval_v1/configs/real_issue_split.yaml
+  assignment_seed: 42
+
+# base_commit below is the task metadata ID used in graph/embedding filenames.
+# Export/import can rewrite Git history hashes inside the snapshot archive.
+# Each function id below is also its exact graph-node ID and NPZ embedding key.
+repositories:
+  - repo: fastapi/fastapi
+    snapshot_task_id: fastapi_15661
+    base_commit: ee22a4b8ca46dcce26c8c183afc4992a888d8be2
+    snapshot_path: data/gemma-4-developer-agent/files/snapshots/fastapi_15661.tgz
+    graph_path: data/gemma-4-developer-agent/files/graphs/fastapi_ee22a4b8ca46dcce26c8c183afc4992a888d8be2.json
+    embeddings_path: data/gemma-4-developer-agent/files/embeddings/fastapi_ee22a4b8ca46dcce26c8c183afc4992a888d8be2.npz
+    expected_function_count: 10
+    # source_file paths are relative to the root INSIDE this snapshot archive.
+    functions:
+      - id: fastapi.encoders.decimal_encoder
+        source_file: fastapi/encoders.py
+        start_line: 59
+        end_line: 81
+      - id: fastapi.dependencies.utils.request_params_to_args
+        source_file: fastapi/dependencies/utils.py
+        start_line: 784
+        end_line: 870
+      - id: fastapi.routing._build_response_args
+        source_file: fastapi/routing.py
+        start_line: 333
+        end_line: 348
+      - id: fastapi.openapi.utils.get_openapi_operation_request_body
+        source_file: fastapi/openapi/utils.py
+        start_line: 180
+        end_line: 212
+      - id: fastapi.openapi.docs._html_safe_json
+        source_file: fastapi/openapi/docs.py
+        start_line: 9
+        end_line: 19
+      - id: fastapi.security.utils.get_authorization_scheme_param
+        source_file: fastapi/security/utils.py
+        start_line: 1
+        end_line: 7
+      - id: fastapi.security.api_key.APIKeyBase.check_api_key
+        source_file: fastapi/security/api_key.py
+        start_line: 47
+        end_line: 52
+      - id: fastapi.utils.generate_unique_id
+        source_file: fastapi/utils.py
+        start_line: 95
+        end_line: 100
+      - id: fastapi._compat.shared.field_annotation_is_scalar_sequence
+        source_file: fastapi/_compat/shared.py
+        start_line: 109
+        end_line: 123
+      - id: fastapi.exceptions.ValidationException._format_endpoint_context
+        source_file: fastapi/exceptions.py
+        start_line: 193
+        end_line: 202
+
+  - repo: psf/requests
+    snapshot_task_id: requests_7505
+    base_commit: 6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6
+    snapshot_path: data/gemma-4-developer-agent/files/snapshots/requests_7505.tgz
+    graph_path: data/gemma-4-developer-agent/files/graphs/requests_6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6.json
+    embeddings_path: data/gemma-4-developer-agent/files/embeddings/requests_6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6.npz
+    expected_function_count: 5
+    functions:
+      - id: requests.utils.super_len
+        source_file: src/requests/utils.py
+        start_line: 160
+        end_line: 228
+      - id: requests.models.PreparedRequest.prepare_url
+        source_file: src/requests/models.py
+        start_line: 486
+        end_line: 566
+      - id: requests.cookies.RequestsCookieJar.get
+        source_file: src/requests/cookies.py
+        start_line: 211
+        end_line: 227
+      - id: requests.sessions.SessionRedirectMixin.resolve_redirects
+        source_file: src/requests/sessions.py
+        start_line: 186
+        end_line: 307
+      - id: requests.sessions.merge_setting
+        source_file: src/requests/sessions.py
+        start_line: 76
+        end_line: 105
+
+  - repo: encode/httpx
+    snapshot_task_id: httpx_3672
+    base_commit: 4acf5c2c37714cc63b5cf71b3e284fca83c90311
+    snapshot_path: data/gemma-4-developer-agent/files/snapshots/httpx_3672.tgz
+    graph_path: data/gemma-4-developer-agent/files/graphs/httpx_4acf5c2c37714cc63b5cf71b3e284fca83c90311.json
+    embeddings_path: data/gemma-4-developer-agent/files/embeddings/httpx_4acf5c2c37714cc63b5cf71b3e284fca83c90311.npz
+    expected_function_count: 5
+    functions:
+      - id: httpx._urlparse.normalize_path
+        source_file: src/httpx/_urlparse.py
+        start_line: 454
+        end_line: 482
+      - id: httpx._headers.Headers.copy_update
+        source_file: src/httpx/_headers.py
+        start_line: 148
+        end_line: 170
+      - id: httpx._parsers.HTTPParser.recv_body
+        source_file: src/httpx/_parsers.py
+        start_line: 331
+        end_line: 376
+      - id: httpx._streams.MultiPartStream.read
+        source_file: src/httpx/_streams.py
+        start_line: 147
+        end_line: 174
+      - id: httpx._pool.ConnectionPool._get_connection
+        source_file: src/httpx/_pool.py
+        start_line: 83
+        end_line: 99
+
+context:
+  version_policy: selected_snapshot_only_for_target_and_all_source_context
+  discovery_policy: graph_neighbors_and_source_references_with_direction_checked_in_source
+  initial_hops: 1
+  initial_max_callers: 1
+  initial_max_callees: 1
+  input_token_budget: 14800  # Includes instructions, context, and chat formatting.
+  allow_unembedded_functions_as_context: true
+  allow_real_issue_text_or_hints: false
+  allow_reference_patch_or_test_patch: false
+  # Some async callers are absent from the inspected FastAPI graph/NPZ files.
+  # Such callers can supply context from this archive but cannot supply a
+  # fixed-vector training target unless an associated embedding actually exists.
+
+# Each query mode supplies its own prompts and per-stage generation overrides.
+# Gemma receives prepared context, with no tool access or repository execution.
+generation:
+  configured: true
+  model_id: google/gemma-4-31B-it-qat-w4a16-ct
+  api_base: http://127.0.0.1:8000/v1
+  tokenizer_endpoint: http://127.0.0.1:8000/tokenize
+  api_key_env: null
+  model_context_limit: 16384
+  temperature: 0.2
+  max_output_tokens: 1536
+  random_seed: 42
+  timeout_seconds: 120
+  max_retries: 0
+  concurrency: 1
+  chat_template_kwargs:
+    enable_thinking: false

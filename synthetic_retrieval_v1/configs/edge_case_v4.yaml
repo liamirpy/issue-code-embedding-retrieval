@@ -1,0 +1,24 @@
+schema_version: 1
+experiment_id: edge_case_v004
+query_type: edge_case
+generation_contract_version: 3
+analysis_payload_encoding: operation_table_v1
+project_root_from_config_directory: ../..
+pilot_config: synthetic_retrieval_v1/configs/pilot.yaml
+default_function: requests.models.PreparedRequest.prepare_url
+results_root: synthetic_retrieval_v1/results/edge_case_v004
+dataset_root: synthetic_retrieval_v1/data/edge_case_v004
+prompts:
+  analysis: synthetic_retrieval_v1/prompts/edge_scope_analysis.md
+  query: synthetic_retrieval_v1/prompts/edge_scope_query.md
+  review: synthetic_retrieval_v1/prompts/edge_scope_review.md
+stages:
+  analysis:
+    temperature: 0.2
+    max_output_tokens: 1536
+  query:
+    temperature: 0.2
+    max_output_tokens: 512
+  review:
+    temperature: 0.0
+    max_output_tokens: 1024

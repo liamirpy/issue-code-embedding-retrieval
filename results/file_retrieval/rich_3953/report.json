@@ -1,0 +1,743 @@
+{
+  "issue_id": "rich_3953",
+  "repository": "Textualize/rich",
+  "commit": "1d402e0c59f8765e420a5a4440eb2fca7465d1ae",
+  "snapshot_sha256": "de9e398789d57d72cf9a4dfc1f1310eeef7492ffcd0283bf5199717bc75b4d7f",
+  "original_issue_sha256": "648942fd86a0da45f4922154fe40f662f27fa5b4f2a0e21824c5f79ebcfaaa0f",
+  "cleaned_issue_sha256": "ea5c2220d817cae893697965808ea9100953ce74bb7cca57458b7ac821f3be82",
+  "model_query_sha256": "648942fd86a0da45f4922154fe40f662f27fa5b4f2a0e21824c5f79ebcfaaa0f",
+  "tokenization": {
+    "original_tokens": 68,
+    "retained_tokens": 68,
+    "dropped_tokens": 0,
+    "truncated": false
+  },
+  "checkpoint": "synthetic_retrieval_v1/results/training_runs/slurm_637294_20261024T193932372128501_84950_17145/epoch_0004",
+  "graph_sha256": "6ef580e18c1b439699b3d081e465dc1b295f8493a793ed6845e711c969e6f80e",
+  "embedding_archive_sha256": "50ec90014597838802b0fcb649fcf1eaaca432501422078c733f8f801be85249",
+  "ranking_scope": "all_original_files_with_mapped_nonzero_code_node_embeddings",
+  "repository_python_files": 213,
+  "mapped_code_nodes": 2012,
+  "ranked_files": 158,
+  "top_100": [
+    {
+      "path": "tests/test_win32_console.py",
+      "similarity": 0.2748340368270874,
+      "best_node_id": "tests.test_win32_console.test_erase_end_of_line",
+      "embedded_node_count": 30,
+      "rank": 1
+    },
+    {
+      "path": "rich/_win32_console.py",
+      "similarity": 0.2736203670501709,
+      "best_node_id": "rich._win32_console.LegacyWindowsTerm.write_text",
+      "embedded_node_count": 34,
+      "rank": 2
+    },
+    {
+      "path": "tests/test_inspect.py",
+      "similarity": 0.26540407538414,
+      "best_node_id": "tests.test_inspect.test_qualname_in_slots",
+      "embedded_node_count": 35,
+      "rank": 3
+    },
+    {
+      "path": "tests/test_text.py",
+      "similarity": 0.26445528864860535,
+      "best_node_id": "tests.test_text.test_print",
+      "embedded_node_count": 92,
+      "rank": 4
+    },
+    {
+      "path": "tests/test_rule.py",
+      "similarity": 0.26444268226623535,
+      "best_node_id": "tests.test_rule.test_rule_cjk",
+      "embedded_node_count": 11,
+      "rank": 5
+    },
+    {
+      "path": "rich/progress.py",
+      "similarity": 0.26440921425819397,
+      "best_node_id": "rich.progress.track",
+      "embedded_node_count": 111,
+      "rank": 6
+    },
+    {
+      "path": "tests/test_align.py",
+      "similarity": 0.2642369866371155,
+      "best_node_id": "tests.test_align.test_bad_align_legal",
+      "embedded_node_count": 16,
+      "rank": 7
+    },
+    {
+      "path": "rich/console.py",
+      "similarity": 0.26419225335121155,
+      "best_node_id": "rich.console.Console.out",
+      "embedded_node_count": 127,
+      "rank": 8
+    },
+    {
+      "path": "rich/live.py",
+      "similarity": 0.2641684412956238,
+      "best_node_id": "rich.live.Live._disable_redirect_io",
+      "embedded_node_count": 18,
+      "rank": 9
+    },
+    {
+      "path": "tests/test_console.py",
+      "similarity": 0.2638600468635559,
+      "best_node_id": "tests.test_console.test_recording_no_stdout_and_no_stderr_files",
+      "embedded_node_count": 110,
+      "rank": 10
+    },
+    {
+      "path": "tests/test_live.py",
+      "similarity": 0.26371651887893677,
+      "best_node_id": "tests.test_live.test_live_state",
+      "embedded_node_count": 12,
+      "rank": 11
+    },
+    {
+      "path": "rich/align.py",
+      "similarity": 0.263051301240921,
+      "best_node_id": "rich.align.Align.__repr__",
+      "embedded_node_count": 16,
+      "rank": 12
+    },
+    {
+      "path": "tests/test_traceback.py",
+      "similarity": 0.2627241909503937,
+      "best_node_id": "tests.test_traceback.test_print_exception_no_msg",
+      "embedded_node_count": 30,
+      "rank": 13
+    },
+    {
+      "path": "tests/test_prompt.py",
+      "similarity": 0.2626531720161438,
+      "best_node_id": "tests.test_prompt.test_prompt_confirm_markup",
+      "embedded_node_count": 8,
+      "rank": 14
+    },
+    {
+      "path": "tests/test_columns.py",
+      "similarity": 0.26233115792274475,
+      "best_node_id": "tests.test_columns.test_render",
+      "embedded_node_count": 2,
+      "rank": 15
+    },
+    {
+      "path": "tests/test_progress.py",
+      "similarity": 0.2616164982318878,
+      "best_node_id": "tests.test_progress.MockClock.__init__",
+      "embedded_node_count": 44,
+      "rank": 16
+    },
+    {
+      "path": "tests/test_pretty.py",
+      "similarity": 0.2612992525100708,
+      "best_node_id": "tests.test_pretty.Hello.__repr__",
+      "embedded_node_count": 85,
+      "rank": 17
+    },
+    {
+      "path": "tests/test_jupyter.py",
+      "similarity": 0.2609308362007141,
+      "best_node_id": "tests.test_jupyter.test_jupyter",
+      "embedded_node_count": 3,
+      "rank": 18
+    },
+    {
+      "path": "tests/test_log.py",
+      "similarity": 0.2608439028263092,
+      "best_node_id": "tests.test_log.test_justify",
+      "embedded_node_count": 5,
+      "rank": 19
+    },
+    {
+      "path": "examples/log.py",
+      "similarity": 0.2603648900985718,
+      "best_node_id": "examples.log.test_locals",
+      "embedded_node_count": 2,
+      "rank": 20
+    },
+    {
+      "path": "rich/_windows.py",
+      "similarity": 0.2581917941570282,
+      "best_node_id": "rich._windows.WindowsConsoleFeatures",
+      "embedded_node_count": 2,
+      "rank": 21
+    },
+    {
+      "path": "tests/test_rich_print.py",
+      "similarity": 0.258175790309906,
+      "best_node_id": "tests.test_rich_print.test_get_console",
+      "embedded_node_count": 7,
+      "rank": 22
+    },
+    {
+      "path": "rich/jupyter.py",
+      "similarity": 0.25791677832603455,
+      "best_node_id": "rich.jupyter.print",
+      "embedded_node_count": 9,
+      "rank": 23
+    },
+    {
+      "path": "tests/test_cells.py",
+      "similarity": 0.2576450705528259,
+      "best_node_id": "tests.test_cells.test_cell_len_short_string",
+      "embedded_node_count": 12,
+      "rank": 24
+    },
+    {
+      "path": "rich/_null_file.py",
+      "similarity": 0.25757330656051636,
+      "best_node_id": "rich._null_file.NullFile.__exit__",
+      "embedded_node_count": 20,
+      "rank": 25
+    },
+    {
+      "path": "tests/test_table.py",
+      "similarity": 0.25748950242996216,
+      "best_node_id": "tests.test_table.test_render_table",
+      "embedded_node_count": 16,
+      "rank": 26
+    },
+    {
+      "path": "rich/cells.py",
+      "similarity": 0.2571750581264496,
+      "best_node_id": "rich.cells.cached_cell_len",
+      "embedded_node_count": 10,
+      "rank": 27
+    },
+    {
+      "path": "rich/panel.py",
+      "similarity": 0.2570441961288452,
+      "best_node_id": "rich.panel.Panel.__init__",
+      "embedded_node_count": 8,
+      "rank": 28
+    },
+    {
+      "path": "tests/test_null_file.py",
+      "similarity": 0.25701451301574707,
+      "best_node_id": "tests.test_null_file.test_null_file",
+      "embedded_node_count": 1,
+      "rank": 29
+    },
+    {
+      "path": "tests/test_syntax.py",
+      "similarity": 0.2566458284854889,
+      "best_node_id": "tests.test_syntax.test_from_path",
+      "embedded_node_count": 25,
+      "rank": 30
+    },
+    {
+      "path": "rich/layout.py",
+      "similarity": 0.2563405930995941,
+      "best_node_id": "rich.layout._Placeholder.__init__",
+      "embedded_node_count": 36,
+      "rank": 31
+    },
+    {
+      "path": "tests/test_control.py",
+      "similarity": 0.2560218274593353,
+      "best_node_id": "tests.test_control.test_escape_control_codes",
+      "embedded_node_count": 7,
+      "rank": 32
+    },
+    {
+      "path": "tests/test_color.py",
+      "similarity": 0.2558934688568115,
+      "best_node_id": "tests.test_color.test_parse_error",
+      "embedded_node_count": 17,
+      "rank": 33
+    },
+    {
+      "path": "rich/pager.py",
+      "similarity": 0.2548474669456482,
+      "best_node_id": "rich.pager.SystemPager.show",
+      "embedded_node_count": 5,
+      "rank": 34
+    },
+    {
+      "path": "tests/test_segment.py",
+      "similarity": 0.2544638514518738,
+      "best_node_id": "tests.test_segment.test_repr",
+      "embedded_node_count": 31,
+      "rank": 35
+    },
+    {
+      "path": "tests/test_getfileno.py",
+      "similarity": 0.25365501642227173,
+      "best_node_id": "tests.test_getfileno.FileLike.fileno",
+      "embedded_node_count": 5,
+      "rank": 36
+    },
+    {
+      "path": "rich/file_proxy.py",
+      "similarity": 0.2534678876399994,
+      "best_node_id": "rich.file_proxy.FileProxy.fileno",
+      "embedded_node_count": 7,
+      "rank": 37
+    },
+    {
+      "path": "rich/errors.py",
+      "similarity": 0.25346484780311584,
+      "best_node_id": "rich.errors.LiveError",
+      "embedded_node_count": 9,
+      "rank": 38
+    },
+    {
+      "path": "tests/test_filesize.py",
+      "similarity": 0.2531256377696991,
+      "best_node_id": "tests.test_filesize.test_pick_unit_and_suffix",
+      "embedded_node_count": 2,
+      "rank": 39
+    },
+    {
+      "path": "rich/color_triplet.py",
+      "similarity": 0.25304973125457764,
+      "best_node_id": "rich.color_triplet.ColorTriplet.hex",
+      "embedded_node_count": 4,
+      "rank": 40
+    },
+    {
+      "path": "rich/_log_render.py",
+      "similarity": 0.2520796060562134,
+      "best_node_id": "rich._log_render.LogRender.__init__",
+      "embedded_node_count": 3,
+      "rank": 41
+    },
+    {
+      "path": "rich/segment.py",
+      "similarity": 0.25156646966934204,
+      "best_node_id": "rich.segment.Segment.__bool__",
+      "embedded_node_count": 32,
+      "rank": 42
+    },
+    {
+      "path": "rich/palette.py",
+      "similarity": 0.25155019760131836,
+      "best_node_id": "rich.palette.ColorBox",
+      "embedded_node_count": 8,
+      "rank": 43
+    },
+    {
+      "path": "rich/_stack.py",
+      "similarity": 0.25151997804641724,
+      "best_node_id": "rich._stack.Stack.top",
+      "embedded_node_count": 3,
+      "rank": 44
+    },
+    {
+      "path": "tests/test_panel.py",
+      "similarity": 0.2510373592376709,
+      "best_node_id": "tests.test_panel.test_render_panel",
+      "embedded_node_count": 8,
+      "rank": 45
+    },
+    {
+      "path": "examples/top_lite_simulator.py",
+      "similarity": 0.25060033798217773,
+      "best_node_id": "examples.top_lite_simulator.Process.time_str",
+      "embedded_node_count": 5,
+      "rank": 46
+    },
+    {
+      "path": "tests/test_color_triplet.py",
+      "similarity": 0.25048160552978516,
+      "best_node_id": "tests.test_color_triplet.test_hex",
+      "embedded_node_count": 3,
+      "rank": 47
+    },
+    {
+      "path": "benchmarks/benchmarks.py",
+      "similarity": 0.2498714029788971,
+      "best_node_id": "benchmarks.benchmarks.TextSuite.time_wrapping",
+      "embedded_node_count": 52,
+      "rank": 48
+    },
+    {
+      "path": "rich/pretty.py",
+      "similarity": 0.24965453147888184,
+      "best_node_id": "rich.pretty.RichFormatter",
+      "embedded_node_count": 41,
+      "rank": 49
+    },
+    {
+      "path": "rich/_extension.py",
+      "similarity": 0.24923133850097656,
+      "best_node_id": "rich._extension.load_ipython_extension",
+      "embedded_node_count": 1,
+      "rank": 50
+    },
+    {
+      "path": "tests/test_columns_align.py",
+      "similarity": 0.24763497710227966,
+      "best_node_id": "tests.test_columns_align.test_align",
+      "embedded_node_count": 2,
+      "rank": 51
+    },
+    {
+      "path": "rich/filesize.py",
+      "similarity": 0.2471625804901123,
+      "best_node_id": "rich.filesize._to_str",
+      "embedded_node_count": 3,
+      "rank": 52
+    },
+    {
+      "path": "tests/test_ansi.py",
+      "similarity": 0.24691109359264374,
+      "best_node_id": "tests.test_ansi.test_decode_issue_2688",
+      "embedded_node_count": 4,
+      "rank": 53
+    },
+    {
+      "path": "tests/test_windows_renderer.py",
+      "similarity": 0.24690330028533936,
+      "best_node_id": "tests.test_windows_renderer.test_text_only",
+      "embedded_node_count": 13,
+      "rank": 54
+    },
+    {
+      "path": "tests/test_stack.py",
+      "similarity": 0.2462778091430664,
+      "best_node_id": "tests.test_stack.test_stack",
+      "embedded_node_count": 1,
+      "rank": 55
+    },
+    {
+      "path": "tests/test_markup.py",
+      "similarity": 0.24574676156044006,
+      "best_node_id": "tests.test_markup.test_render_escape",
+      "embedded_node_count": 21,
+      "rank": 56
+    },
+    {
+      "path": "tests/test_screen.py",
+      "similarity": 0.24540485441684723,
+      "best_node_id": "tests.test_screen.test_screen",
+      "embedded_node_count": 1,
+      "rank": 57
+    },
+    {
+      "path": "examples/fullscreen.py",
+      "similarity": 0.24510177969932556,
+      "best_node_id": "examples.fullscreen.make_syntax",
+      "embedded_node_count": 5,
+      "rank": 58
+    },
+    {
+      "path": "tests/test_tree.py",
+      "similarity": 0.24466830492019653,
+      "best_node_id": "tests.test_tree.test_render_double_branch",
+      "embedded_node_count": 11,
+      "rank": 59
+    },
+    {
+      "path": "tests/test_pick.py",
+      "similarity": 0.24408534169197083,
+      "best_node_id": "tests.test_pick.test_pick_bool",
+      "embedded_node_count": 1,
+      "rank": 60
+    },
+    {
+      "path": "rich/syntax.py",
+      "similarity": 0.24399174749851227,
+      "best_node_id": "rich.syntax.Syntax._process_code",
+      "embedded_node_count": 37,
+      "rank": 61
+    },
+    {
+      "path": "rich/_inspect.py",
+      "similarity": 0.24385836720466614,
+      "best_node_id": "rich._inspect._first_paragraph",
+      "embedded_node_count": 13,
+      "rank": 62
+    },
+    {
+      "path": "rich/tree.py",
+      "similarity": 0.24372218549251556,
+      "best_node_id": "rich.tree.Tree.make_guide",
+      "embedded_node_count": 6,
+      "rank": 63
+    },
+    {
+      "path": "rich/constrain.py",
+      "similarity": 0.24336181581020355,
+      "best_node_id": "rich.constrain.Constrain.__rich_console__",
+      "embedded_node_count": 4,
+      "rank": 64
+    },
+    {
+      "path": "tests/test_tools.py",
+      "similarity": 0.24315428733825684,
+      "best_node_id": "tests.test_tools.test_loop_first",
+      "embedded_node_count": 4,
+      "rank": 65
+    },
+    {
+      "path": "tests/test_block_bar.py",
+      "similarity": 0.24292521178722382,
+      "best_node_id": "tests.test_block_bar.test_repr",
+      "embedded_node_count": 4,
+      "rank": 66
+    },
+    {
+      "path": "rich/bar.py",
+      "similarity": 0.2426900863647461,
+      "best_node_id": "rich.bar.Bar.__repr__",
+      "embedded_node_count": 5,
+      "rank": 67
+    },
+    {
+      "path": "tests/test_logging.py",
+      "similarity": 0.24117104709148407,
+      "best_node_id": "tests.test_logging.test_markup_and_highlight",
+      "embedded_node_count": 5,
+      "rank": 68
+    },
+    {
+      "path": "rich/rule.py",
+      "similarity": 0.24115996062755585,
+      "best_node_id": "rich.rule.Rule.__init__",
+      "embedded_node_count": 6,
+      "rank": 69
+    },
+    {
+      "path": "tests/test_layout.py",
+      "similarity": 0.2411506623029709,
+      "best_node_id": "tests.test_layout.test_refresh_screen",
+      "embedded_node_count": 6,
+      "rank": 70
+    },
+    {
+      "path": "tests/test_file_proxy.py",
+      "similarity": 0.24046862125396729,
+      "best_node_id": "tests.test_file_proxy.test_new_lines",
+      "embedded_node_count": 3,
+      "rank": 71
+    },
+    {
+      "path": "rich/color.py",
+      "similarity": 0.2401174157857895,
+      "best_node_id": "rich.color.Color.__rich_repr__",
+      "embedded_node_count": 22,
+      "rank": 72
+    },
+    {
+      "path": "rich/__init__.py",
+      "similarity": 0.2399299442768097,
+      "best_node_id": "rich.reconfigure",
+      "embedded_node_count": 5,
+      "rank": 73
+    },
+    {
+      "path": "tests/test_protocol.py",
+      "similarity": 0.2396368831396103,
+      "best_node_id": "tests.test_protocol.test_rich_cast",
+      "embedded_node_count": 17,
+      "rank": 74
+    },
+    {
+      "path": "rich/ansi.py",
+      "similarity": 0.2394597828388214,
+      "best_node_id": "rich.ansi.AnsiDecoder.decode",
+      "embedded_node_count": 7,
+      "rank": 75
+    },
+    {
+      "path": "rich/prompt.py",
+      "similarity": 0.23916958272457123,
+      "best_node_id": "rich.prompt.InvalidResponse.__rich__",
+      "embedded_node_count": 21,
+      "rank": 76
+    },
+    {
+      "path": "tests/test_repr.py",
+      "similarity": 0.23820899426937103,
+      "best_node_id": "tests.test_repr.test_rich_pretty_angular",
+      "embedded_node_count": 26,
+      "rank": 77
+    },
+    {
+      "path": "tests/test_padding.py",
+      "similarity": 0.2379368096590042,
+      "best_node_id": "tests.test_padding.test_expand_false",
+      "embedded_node_count": 5,
+      "rank": 78
+    },
+    {
+      "path": "rich/scope.py",
+      "similarity": 0.2373884916305542,
+      "best_node_id": "rich.scope.test",
+      "embedded_node_count": 3,
+      "rank": 79
+    },
+    {
+      "path": "rich/control.py",
+      "similarity": 0.2363417148590088,
+      "best_node_id": "rich.control.escape_control_codes",
+      "embedded_node_count": 16,
+      "rank": 80
+    },
+    {
+      "path": "tests/test_spinner.py",
+      "similarity": 0.23607999086380005,
+      "best_node_id": "tests.test_spinner.test_spinner_render",
+      "embedded_node_count": 6,
+      "rank": 81
+    },
+    {
+      "path": "tests/test_containers.py",
+      "similarity": 0.23593346774578094,
+      "best_node_id": "tests.test_containers.test_renderables_empty",
+      "embedded_node_count": 4,
+      "rank": 82
+    },
+    {
+      "path": "rich/styled.py",
+      "similarity": 0.23568560183048248,
+      "best_node_id": "rich.styled.Styled.__rich_measure__",
+      "embedded_node_count": 4,
+      "rank": 83
+    },
+    {
+      "path": "rich/columns.py",
+      "similarity": 0.23546721041202545,
+      "best_node_id": "rich.columns.Columns.__init__",
+      "embedded_node_count": 5,
+      "rank": 84
+    },
+    {
+      "path": "rich/text.py",
+      "similarity": 0.23464059829711914,
+      "best_node_id": "rich.text.Text.align",
+      "embedded_node_count": 65,
+      "rank": 85
+    },
+    {
+      "path": "rich/__main__.py",
+      "similarity": 0.2332611382007599,
+      "best_node_id": "rich.__main__.ColorBox.__rich_measure__",
+      "embedded_node_count": 5,
+      "rank": 86
+    },
+    {
+      "path": "rich/protocol.py",
+      "similarity": 0.23277148604393005,
+      "best_node_id": "rich.protocol.rich_cast",
+      "embedded_node_count": 2,
+      "rank": 87
+    },
+    {
+      "path": "rich/padding.py",
+      "similarity": 0.23260629177093506,
+      "best_node_id": "rich.padding.Padding.__repr__",
+      "embedded_node_count": 7,
+      "rank": 88
+    },
+    {
+      "path": "rich/containers.py",
+      "similarity": 0.23257608711719513,
+      "best_node_id": "rich.containers.Lines.__repr__",
+      "embedded_node_count": 18,
+      "rank": 89
+    },
+    {
+      "path": "tests/test_bar.py",
+      "similarity": 0.23244959115982056,
+      "best_node_id": "tests.test_bar.test_measure",
+      "embedded_node_count": 7,
+      "rank": 90
+    },
+    {
+      "path": "rich/traceback.py",
+      "similarity": 0.2323375791311264,
+      "best_node_id": "rich.traceback._SyntaxError",
+      "embedded_node_count": 26,
+      "rank": 91
+    },
+    {
+      "path": "tests/test_measure.py",
+      "similarity": 0.23233726620674133,
+      "best_node_id": "tests.test_measure.test_no_renderable",
+      "embedded_node_count": 4,
+      "rank": 92
+    },
+    {
+      "path": "tests/test_status.py",
+      "similarity": 0.23206938803195953,
+      "best_node_id": "tests.test_status.test_renderable",
+      "embedded_node_count": 2,
+      "rank": 93
+    },
+    {
+      "path": "examples/group2.py",
+      "similarity": 0.23205651342868805,
+      "best_node_id": "examples.group2.get_panels",
+      "embedded_node_count": 1,
+      "rank": 94
+    },
+    {
+      "path": "tests/test_emoji.py",
+      "similarity": 0.23171375691890717,
+      "best_node_id": "tests.test_emoji.test_str_repr",
+      "embedded_node_count": 6,
+      "rank": 95
+    },
+    {
+      "path": "rich/diagnose.py",
+      "similarity": 0.2314971387386322,
+      "best_node_id": "rich.diagnose.report",
+      "embedded_node_count": 1,
+      "rank": 96
+    },
+    {
+      "path": "rich/_fileno.py",
+      "similarity": 0.23131820559501648,
+      "best_node_id": "rich._fileno.get_fileno",
+      "embedded_node_count": 1,
+      "rank": 97
+    },
+    {
+      "path": "rich/table.py",
+      "similarity": 0.23130694031715393,
+      "best_node_id": "rich.table.Table.__rich_measure__",
+      "embedded_node_count": 30,
+      "rank": 98
+    },
+    {
+      "path": "rich/emoji.py",
+      "similarity": 0.23105472326278687,
+      "best_node_id": "rich.emoji.Emoji.__str__",
+      "embedded_node_count": 7,
+      "rank": 99
+    },
+    {
+      "path": "rich/measure.py",
+      "similarity": 0.23028478026390076,
+      "best_node_id": "rich.measure.Measurement.span",
+      "embedded_node_count": 8,
+      "rank": 100
+    }
+  ],
+  "evaluation": {
+    "eligible_original_developer_files": [
+      "rich/cells.py"
+    ],
+    "best_developer_file_rank": 27,
+    "hit": {
+      "hit@1": false,
+      "hit@5": false,
+      "hit@10": false,
+      "hit@50": true,
+      "hit@100": true
+    },
+    "mrr": 0.037037037037037035
+  },
+  "artifacts": {
+    "query": "baseline_v7/trained_embedding/server_results_002/rich_3953/query.txt",
+    "vector": "baseline_v7/trained_embedding/server_results_002/rich_3953/query_vector.npy",
+    "complete_file_ranking": "baseline_v7/trained_embedding/server_results_002/rich_3953/file_ranking.csv"
+  }
+}
