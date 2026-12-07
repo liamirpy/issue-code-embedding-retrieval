@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Issue-to-Code Embedding Retrieval
 
 A standalone research package for learning a projection from issue-text embeddings to existing code-node vectors. This repository preserves historical training and evaluation results; it is separate from the APR pipeline.
@@ -70,3 +71,6 @@ These are different evaluation units/populations, not directly comparable config
 ## Publication boundaries
 
 `.gitignore` excludes local data, checkpoints, caches and new run outputs. Historical result JSON is retained. The Git remote is `git@github.com:liamirpy/issue-code-embedding-retrieval.git`; preparing this folder does not publish it. No license grant is inferred for third-party data or model weights. Obtain appropriate redistribution permission before uploading them. No original APR files were changed.
+=======
+# issue-code-embedding-retrieval
+>>>>>>> origin/main
