@@ -4,6 +4,8 @@ This repository contains a reproducible research implementation for learning an 
 
 The accompanying paper is [Teaching Code Retrievers with Gemma 4: Source-Grounded Synthetic Queries for GitHub Issue Localization](paper/main.tex). The paper is the authoritative description of the reported experiment; this README is the practical guide to the code and artifacts. The pipeline figure is available at [paper/pipline.png](paper/pipline.png).
 
+![Issue-to-code retrieval pipeline](paper/pipline.png)
+
 The central question is whether a natural-language software issue can be mapped into the same vector space as existing source-code nodes so that relevant functions and files receive high cosine-similarity scores.
 
 ## Pipeline
