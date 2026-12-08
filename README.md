@@ -103,6 +103,7 @@ Reference-edit labels are approximate: changed old lines map to the innermost en
 | `results/` | Historical metrics, predictions, and verification logs |
 | `REPORT/` | Academic report and source manifest |
 | `paper/` | Final paper source and pipeline figure |
+| `data/synthetic_queries/` | Sanitized 1,135-row public synthetic-query export |
 | `local_data/` | Local bundles and checkpoint; excluded from Git |
 
 ## Reproducibility
@@ -130,6 +131,7 @@ The packaged local bundles contain 1,135 rows, while the historical run records 
 ## Scope and limitations
 
 - Code vectors are precomputed inputs; this repository does not train a code encoder.
+- The sanitized synthetic-query export is included under `data/synthetic_queries/`; raw embeddings and repository snapshots are not.
 - The original code-vector model is unspecified in the available metadata.
 - Synthetic queries are automatically accepted and not human-curated.
 - Reference-edit labels are approximate locations, not verified root causes.

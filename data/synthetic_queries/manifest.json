@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "quality_status": "provisional_automatic_acceptances; not human-curated or a verified-bug dataset",
+  "training_rows": 1135,
+  "candidate_functions": 782,
+  "provenance": {
+    "batch_id": "full_inventory_v1",
+    "note": "Frozen automatic acceptances; no additional semantic or human review."
+  },
+  "files": {
+    "queries_1135_jsonl": "queries_1135.jsonl"
+  }
+}
